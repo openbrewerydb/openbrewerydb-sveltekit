@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-04T02:19:52.819Z",
+  "generated_at": "2026-12-08T05:58:43.880Z",
   "repositories": [
     "openbrewerydb/openbrewerydb",
     "openbrewerydb/openbrewerydb-laravel-api",
     "openbrewerydb/openbrewerydb-sveltekit"
   ],
-  "count": 83,
+  "count": 84,
   "contributors": [
     {
       "login": "chrisjm",
       "id": 96110,
       "avatar_url": "https://avatars.githubusercontent.com/u/96110?v=4",
       "html_url": "https://github.com/chrisjm",
-      "contributions": 571,
+      "contributions": 575,
       "repos": [
         {
           "type": "dataset",
-          "contributions": 406,
+          "contributions": 409,
           "url": "https://github.com/openbrewerydb/openbrewerydb"
         },
         {
@@ -26,7 +26,7 @@
         },
         {
           "type": "website",
-          "contributions": 150,
+          "contributions": 151,
           "url": "https://github.com/openbrewerydb/openbrewerydb-sveltekit"
         }
       ]
@@ -36,16 +36,16 @@
       "id": 1144087,
       "avatar_url": "https://avatars.githubusercontent.com/u/1144087?v=4",
       "html_url": "https://github.com/alexjustesen",
-      "contributions": 137,
+      "contributions": 149,
       "repos": [
         {
           "type": "dataset",
-          "contributions": 38,
+          "contributions": 48,
           "url": "https://github.com/openbrewerydb/openbrewerydb"
         },
         {
           "type": "api",
-          "contributions": 99,
+          "contributions": 101,
           "url": "https://github.com/openbrewerydb/openbrewerydb-laravel-api"
         }
       ]
@@ -397,66 +397,10 @@
       ]
     },
     {
-      "login": "alexchong",
-      "id": 18007017,
-      "avatar_url": "https://avatars.githubusercontent.com/u/18007017?v=4",
-      "html_url": "https://github.com/alexchong",
-      "contributions": 2,
-      "repos": [
-        {
-          "type": "dataset",
-          "contributions": 2,
-          "url": "https://github.com/openbrewerydb/openbrewerydb"
-        }
-      ]
-    },
-    {
-      "login": "buzzamus",
-      "id": 15583028,
-      "avatar_url": "https://avatars.githubusercontent.com/u/15583028?v=4",
-      "html_url": "https://github.com/buzzamus",
-      "contributions": 2,
-      "repos": [
-        {
-          "type": "dataset",
-          "contributions": 2,
-          "url": "https://github.com/openbrewerydb/openbrewerydb"
-        }
-      ]
-    },
-    {
-      "login": "cleif",
-      "id": 6209424,
-      "avatar_url": "https://avatars.githubusercontent.com/u/6209424?v=4",
-      "html_url": "https://github.com/cleif",
-      "contributions": 2,
-      "repos": [
-        {
-          "type": "dataset",
-          "contributions": 2,
-          "url": "https://github.com/openbrewerydb/openbrewerydb"
-        }
-      ]
-    },
-    {
-      "login": "danieleremchuk",
-      "id": 50344935,
-      "avatar_url": "https://avatars.githubusercontent.com/u/50344935?v=4",
-      "html_url": "https://github.com/danieleremchuk",
-      "contributions": 2,
-      "repos": [
-        {
-          "type": "dataset",
-          "contributions": 2,
-          "url": "https://github.com/openbrewerydb/openbrewerydb"
-        }
-      ]
-    },
-    {
-      "login": "Jocce-Nilsson",
-      "id": 59723488,
-      "avatar_url": "https://avatars.githubusercontent.com/u/59723488?v=4",
-      "html_url": "https://github.com/Jocce-Nilsson",
+      "login": "milsman2",
+      "id": 72627575,
+      "avatar_url": "https://avatars.githubusercontent.com/u/72627575?v=4",
+      "html_url": "https://github.com/milsman2",
       "contributions": 2,
       "repos": [
         {
@@ -481,10 +425,66 @@
       ]
     },
     {
-      "login": "milsman2",
-      "id": 72627575,
-      "avatar_url": "https://avatars.githubusercontent.com/u/72627575?v=4",
-      "html_url": "https://github.com/milsman2",
+      "login": "Jocce-Nilsson",
+      "id": 59723488,
+      "avatar_url": "https://avatars.githubusercontent.com/u/59723488?v=4",
+      "html_url": "https://github.com/Jocce-Nilsson",
+      "contributions": 2,
+      "repos": [
+        {
+          "type": "dataset",
+          "contributions": 2,
+          "url": "https://github.com/openbrewerydb/openbrewerydb"
+        }
+      ]
+    },
+    {
+      "login": "danieleremchuk",
+      "id": 50344935,
+      "avatar_url": "https://avatars.githubusercontent.com/u/50344935?v=4",
+      "html_url": "https://github.com/danieleremchuk",
+      "contributions": 2,
+      "repos": [
+        {
+          "type": "dataset",
+          "contributions": 2,
+          "url": "https://github.com/openbrewerydb/openbrewerydb"
+        }
+      ]
+    },
+    {
+      "login": "cleif",
+      "id": 6209424,
+      "avatar_url": "https://avatars.githubusercontent.com/u/6209424?v=4",
+      "html_url": "https://github.com/cleif",
+      "contributions": 2,
+      "repos": [
+        {
+          "type": "dataset",
+          "contributions": 2,
+          "url": "https://github.com/openbrewerydb/openbrewerydb"
+        }
+      ]
+    },
+    {
+      "login": "buzzamus",
+      "id": 15583028,
+      "avatar_url": "https://avatars.githubusercontent.com/u/15583028?v=4",
+      "html_url": "https://github.com/buzzamus",
+      "contributions": 2,
+      "repos": [
+        {
+          "type": "dataset",
+          "contributions": 2,
+          "url": "https://github.com/openbrewerydb/openbrewerydb"
+        }
+      ]
+    },
+    {
+      "login": "alexchong",
+      "id": 18007017,
+      "avatar_url": "https://avatars.githubusercontent.com/u/18007017?v=4",
+      "html_url": "https://github.com/alexchong",
       "contributions": 2,
       "repos": [
         {
@@ -533,108 +533,10 @@
       ]
     },
     {
-      "login": "zingi",
-      "id": 9286499,
-      "avatar_url": "https://avatars.githubusercontent.com/u/9286499?v=4",
-      "html_url": "https://github.com/zingi",
-      "contributions": 1,
-      "repos": [
-        {
-          "type": "dataset",
-          "contributions": 1,
-          "url": "https://github.com/openbrewerydb/openbrewerydb"
-        }
-      ]
-    },
-    {
-      "login": "lglasbergen",
-      "id": 3315075,
-      "avatar_url": "https://avatars.githubusercontent.com/u/3315075?v=4",
-      "html_url": "https://github.com/lglasbergen",
-      "contributions": 1,
-      "repos": [
-        {
-          "type": "dataset",
-          "contributions": 1,
-          "url": "https://github.com/openbrewerydb/openbrewerydb"
-        }
-      ]
-    },
-    {
-      "login": "vtbassmatt",
-      "id": 714283,
-      "avatar_url": "https://avatars.githubusercontent.com/u/714283?v=4",
-      "html_url": "https://github.com/vtbassmatt",
-      "contributions": 1,
-      "repos": [
-        {
-          "type": "dataset",
-          "contributions": 1,
-          "url": "https://github.com/openbrewerydb/openbrewerydb"
-        }
-      ]
-    },
-    {
-      "login": "nathanpeters8",
-      "id": 77593152,
-      "avatar_url": "https://avatars.githubusercontent.com/u/77593152?v=4",
-      "html_url": "https://github.com/nathanpeters8",
-      "contributions": 1,
-      "repos": [
-        {
-          "type": "dataset",
-          "contributions": 1,
-          "url": "https://github.com/openbrewerydb/openbrewerydb"
-        }
-      ]
-    },
-    {
-      "login": "nhance",
-      "id": 602226,
-      "avatar_url": "https://avatars.githubusercontent.com/u/602226?v=4",
-      "html_url": "https://github.com/nhance",
-      "contributions": 1,
-      "repos": [
-        {
-          "type": "dataset",
-          "contributions": 1,
-          "url": "https://github.com/openbrewerydb/openbrewerydb"
-        }
-      ]
-    },
-    {
-      "login": "nicole440",
-      "id": 111709554,
-      "avatar_url": "https://avatars.githubusercontent.com/u/111709554?v=4",
-      "html_url": "https://github.com/nicole440",
-      "contributions": 1,
-      "repos": [
-        {
-          "type": "dataset",
-          "contributions": 1,
-          "url": "https://github.com/openbrewerydb/openbrewerydb"
-        }
-      ]
-    },
-    {
-      "login": "Stormalias",
-      "id": 44340476,
-      "avatar_url": "https://avatars.githubusercontent.com/u/44340476?v=4",
-      "html_url": "https://github.com/Stormalias",
-      "contributions": 1,
-      "repos": [
-        {
-          "type": "dataset",
-          "contributions": 1,
-          "url": "https://github.com/openbrewerydb/openbrewerydb"
-        }
-      ]
-    },
-    {
-      "login": "Qerewe",
-      "id": 20256930,
-      "avatar_url": "https://avatars.githubusercontent.com/u/20256930?v=4",
-      "html_url": "https://github.com/Qerewe",
+      "login": "RyanMallette",
+      "id": 13306840,
+      "avatar_url": "https://avatars.githubusercontent.com/u/13306840?v=4",
+      "html_url": "https://github.com/RyanMallette",
       "contributions": 1,
       "repos": [
         {
@@ -659,10 +561,108 @@
       ]
     },
     {
-      "login": "RyanMallette",
-      "id": 13306840,
-      "avatar_url": "https://avatars.githubusercontent.com/u/13306840?v=4",
-      "html_url": "https://github.com/RyanMallette",
+      "login": "Qerewe",
+      "id": 20256930,
+      "avatar_url": "https://avatars.githubusercontent.com/u/20256930?v=4",
+      "html_url": "https://github.com/Qerewe",
+      "contributions": 1,
+      "repos": [
+        {
+          "type": "dataset",
+          "contributions": 1,
+          "url": "https://github.com/openbrewerydb/openbrewerydb"
+        }
+      ]
+    },
+    {
+      "login": "Stormalias",
+      "id": 44340476,
+      "avatar_url": "https://avatars.githubusercontent.com/u/44340476?v=4",
+      "html_url": "https://github.com/Stormalias",
+      "contributions": 1,
+      "repos": [
+        {
+          "type": "dataset",
+          "contributions": 1,
+          "url": "https://github.com/openbrewerydb/openbrewerydb"
+        }
+      ]
+    },
+    {
+      "login": "vlookup",
+      "id": 7464196,
+      "avatar_url": "https://avatars.githubusercontent.com/u/7464196?v=4",
+      "html_url": "https://github.com/vlookup",
+      "contributions": 1,
+      "repos": [
+        {
+          "type": "dataset",
+          "contributions": 1,
+          "url": "https://github.com/openbrewerydb/openbrewerydb"
+        }
+      ]
+    },
+    {
+      "login": "nicole440",
+      "id": 111709554,
+      "avatar_url": "https://avatars.githubusercontent.com/u/111709554?v=4",
+      "html_url": "https://github.com/nicole440",
+      "contributions": 1,
+      "repos": [
+        {
+          "type": "dataset",
+          "contributions": 1,
+          "url": "https://github.com/openbrewerydb/openbrewerydb"
+        }
+      ]
+    },
+    {
+      "login": "nhance",
+      "id": 602226,
+      "avatar_url": "https://avatars.githubusercontent.com/u/602226?v=4",
+      "html_url": "https://github.com/nhance",
+      "contributions": 1,
+      "repos": [
+        {
+          "type": "dataset",
+          "contributions": 1,
+          "url": "https://github.com/openbrewerydb/openbrewerydb"
+        }
+      ]
+    },
+    {
+      "login": "nathanpeters8",
+      "id": 77593152,
+      "avatar_url": "https://avatars.githubusercontent.com/u/77593152?v=4",
+      "html_url": "https://github.com/nathanpeters8",
+      "contributions": 1,
+      "repos": [
+        {
+          "type": "dataset",
+          "contributions": 1,
+          "url": "https://github.com/openbrewerydb/openbrewerydb"
+        }
+      ]
+    },
+    {
+      "login": "vtbassmatt",
+      "id": 714283,
+      "avatar_url": "https://avatars.githubusercontent.com/u/714283?v=4",
+      "html_url": "https://github.com/vtbassmatt",
+      "contributions": 1,
+      "repos": [
+        {
+          "type": "dataset",
+          "contributions": 1,
+          "url": "https://github.com/openbrewerydb/openbrewerydb"
+        }
+      ]
+    },
+    {
+      "login": "lglasbergen",
+      "id": 3315075,
+      "avatar_url": "https://avatars.githubusercontent.com/u/3315075?v=4",
+      "html_url": "https://github.com/lglasbergen",
       "contributions": 1,
       "repos": [
         {
@@ -831,6 +831,20 @@
       "id": 17362961,
       "avatar_url": "https://avatars.githubusercontent.com/u/17362961?v=4",
       "html_url": "https://github.com/willkrakow",
+      "contributions": 1,
+      "repos": [
+        {
+          "type": "dataset",
+          "contributions": 1,
+          "url": "https://github.com/openbrewerydb/openbrewerydb"
+        }
+      ]
+    },
+    {
+      "login": "zingi",
+      "id": 9286499,
+      "avatar_url": "https://avatars.githubusercontent.com/u/9286499?v=4",
+      "html_url": "https://github.com/zingi",
       "contributions": 1,
       "repos": [
         {

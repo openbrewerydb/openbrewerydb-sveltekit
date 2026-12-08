@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T02:19:50.905Z",
+  "generated_at": "2026-12-08T05:58:41.863Z",
   "repos": {
     "openbrewerydb/openbrewerydb": {
       "type": "dataset",
@@ -8,6 +8,149 @@
       "fallback": {
         "kind": "pull_requests",
         "items": [
+          {
+            "number": 341,
+            "title": "data: mark Black Market Brewing Co in Temecula as closed",
+            "url": "https://github.com/openbrewerydb/openbrewerydb/pull/341",
+            "state": "closed",
+            "merged_at": "2026-12-08T05:53:12Z",
+            "closed_at": "2026-12-08T05:53:13Z",
+            "user": {
+              "login": "alexjustesen",
+              "html_url": "https://github.com/alexjustesen",
+              "avatar_url": "https://avatars.githubusercontent.com/u/1144087?v=4"
+            }
+          },
+          {
+            "number": 339,
+            "title": "data: mark Ivanhoe Ale Works in Denison as closed",
+            "url": "https://github.com/openbrewerydb/openbrewerydb/pull/339",
+            "state": "closed",
+            "merged_at": "2026-12-08T05:52:22Z",
+            "closed_at": "2026-12-08T05:52:22Z",
+            "user": {
+              "login": "alexjustesen",
+              "html_url": "https://github.com/alexjustesen",
+              "avatar_url": "https://avatars.githubusercontent.com/u/1144087?v=4"
+            }
+          },
+          {
+            "number": 340,
+            "title": "data: add Mixed Culture Brewing Co. to Minnesota",
+            "url": "https://github.com/openbrewerydb/openbrewerydb/pull/340",
+            "state": "closed",
+            "merged_at": "2026-12-08T05:52:04Z",
+            "closed_at": "2026-12-08T05:52:04Z",
+            "user": {
+              "login": "alexjustesen",
+              "html_url": "https://github.com/alexjustesen",
+              "avatar_url": "https://avatars.githubusercontent.com/u/1144087?v=4"
+            }
+          },
+          {
+            "number": 335,
+            "title": "data: add 1 and update 1 brewery record in Washington",
+            "url": "https://github.com/openbrewerydb/openbrewerydb/pull/335",
+            "state": "closed",
+            "merged_at": "2026-12-08T05:50:45Z",
+            "closed_at": "2026-12-08T05:50:45Z",
+            "user": {
+              "login": "alexjustesen",
+              "html_url": "https://github.com/alexjustesen",
+              "avatar_url": "https://avatars.githubusercontent.com/u/1144087?v=4"
+            }
+          },
+          {
+            "number": 336,
+            "title": "data: mark 3 breweries in Oregon as closed",
+            "url": "https://github.com/openbrewerydb/openbrewerydb/pull/336",
+            "state": "closed",
+            "merged_at": "2026-12-08T05:49:48Z",
+            "closed_at": "2026-12-08T05:49:48Z",
+            "user": {
+              "login": "alexjustesen",
+              "html_url": "https://github.com/alexjustesen",
+              "avatar_url": "https://avatars.githubusercontent.com/u/1144087?v=4"
+            }
+          },
+          {
+            "number": 334,
+            "title": "data: mark Copper Pig Brewery in Lancaster, NH as closed",
+            "url": "https://github.com/openbrewerydb/openbrewerydb/pull/334",
+            "state": "closed",
+            "merged_at": "2026-12-08T05:49:32Z",
+            "closed_at": "2026-12-08T05:49:32Z",
+            "user": {
+              "login": "alexjustesen",
+              "html_url": "https://github.com/alexjustesen",
+              "avatar_url": "https://avatars.githubusercontent.com/u/1144087?v=4"
+            }
+          },
+          {
+            "number": 333,
+            "title": "data: mark Banded Brewing in Biddeford, ME as closed",
+            "url": "https://github.com/openbrewerydb/openbrewerydb/pull/333",
+            "state": "closed",
+            "merged_at": "2026-12-08T05:48:04Z",
+            "closed_at": "2026-12-08T05:48:04Z",
+            "user": {
+              "login": "alexjustesen",
+              "html_url": "https://github.com/alexjustesen",
+              "avatar_url": "https://avatars.githubusercontent.com/u/1144087?v=4"
+            }
+          },
+          {
+            "number": 332,
+            "title": "data: mark 2 Bootstrap Brewing locations in Colorado as closed",
+            "url": "https://github.com/openbrewerydb/openbrewerydb/pull/332",
+            "state": "closed",
+            "merged_at": "2026-12-08T05:47:32Z",
+            "closed_at": "2026-12-08T05:47:32Z",
+            "user": {
+              "login": "alexjustesen",
+              "html_url": "https://github.com/alexjustesen",
+              "avatar_url": "https://avatars.githubusercontent.com/u/1144087?v=4"
+            }
+          },
+          {
+            "number": 331,
+            "title": "data: add The Rosecourt Brewery to New Jersey",
+            "url": "https://github.com/openbrewerydb/openbrewerydb/pull/331",
+            "state": "closed",
+            "merged_at": "2026-12-08T05:46:51Z",
+            "closed_at": "2026-12-08T05:46:51Z",
+            "user": {
+              "login": "alexjustesen",
+              "html_url": "https://github.com/alexjustesen",
+              "avatar_url": "https://avatars.githubusercontent.com/u/1144087?v=4"
+            }
+          },
+          {
+            "number": 330,
+            "title": "Mark Intuition Ale Works (Jacksonville) locations as closed",
+            "url": "https://github.com/openbrewerydb/openbrewerydb/pull/330",
+            "state": "closed",
+            "merged_at": "2026-12-08T05:46:06Z",
+            "closed_at": "2026-12-08T05:46:06Z",
+            "user": {
+              "login": "vlookup",
+              "html_url": "https://github.com/vlookup",
+              "avatar_url": "https://avatars.githubusercontent.com/u/7464196?v=4"
+            }
+          },
+          {
+            "number": 329,
+            "title": "ci: skip the human verification checklist job on forks",
+            "url": "https://github.com/openbrewerydb/openbrewerydb/pull/329",
+            "state": "closed",
+            "merged_at": "2026-12-05T19:06:50Z",
+            "closed_at": "2026-12-05T19:06:50Z",
+            "user": {
+              "login": "alexjustesen",
+              "html_url": "https://github.com/alexjustesen",
+              "avatar_url": "https://avatars.githubusercontent.com/u/1144087?v=4"
+            }
+          },
           {
             "number": 328,
             "title": "data: add 3 and update 4 brewery records in Virginia",
@@ -111,136 +254,6 @@
               "html_url": "https://github.com/alexjustesen",
               "avatar_url": "https://avatars.githubusercontent.com/u/1144087?v=4"
             }
-          },
-          {
-            "number": 324,
-            "title": "Remove Lidl in Arlington",
-            "url": "https://github.com/openbrewerydb/openbrewerydb/pull/324",
-            "state": "closed",
-            "merged_at": "2026-11-29T19:14:49Z",
-            "closed_at": "2026-11-29T19:14:49Z",
-            "user": {
-              "login": "k-kreitzer",
-              "html_url": "https://github.com/k-kreitzer",
-              "avatar_url": "https://avatars.githubusercontent.com/u/57009336?v=4"
-            }
-          },
-          {
-            "number": 323,
-            "title": "feat: verify brewery changes with author reactions",
-            "url": "https://github.com/openbrewerydb/openbrewerydb/pull/323",
-            "state": "closed",
-            "merged_at": "2026-11-29T04:43:29Z",
-            "closed_at": "2026-11-29T04:43:30Z",
-            "user": {
-              "login": "chrisjm",
-              "html_url": "https://github.com/chrisjm",
-              "avatar_url": "https://avatars.githubusercontent.com/u/96110?v=4"
-            }
-          },
-          {
-            "number": 312,
-            "title": "Update Netherlands: 845 new breweries, province files refreshed from nederlandsebiercultuur.nl",
-            "url": "https://github.com/openbrewerydb/openbrewerydb/pull/312",
-            "state": "closed",
-            "merged_at": "2026-10-28T04:08:22Z",
-            "closed_at": "2026-10-28T04:08:22Z",
-            "user": {
-              "login": "nlbrouwerij",
-              "html_url": "https://github.com/nlbrouwerij",
-              "avatar_url": "https://avatars.githubusercontent.com/u/342081418?v=4"
-            }
-          },
-          {
-            "number": 313,
-            "title": "chore: trim devDependencies and dead code",
-            "url": "https://github.com/openbrewerydb/openbrewerydb/pull/313",
-            "state": "closed",
-            "merged_at": "2026-10-28T05:01:16Z",
-            "closed_at": "2026-10-28T05:01:17Z",
-            "user": {
-              "login": "chrisjm",
-              "html_url": "https://github.com/chrisjm",
-              "avatar_url": "https://avatars.githubusercontent.com/u/96110?v=4"
-            }
-          },
-          {
-            "number": 310,
-            "title": "data: Connecticut website, phone, and Kent Falls Northford updates",
-            "url": "https://github.com/openbrewerydb/openbrewerydb/pull/310",
-            "state": "closed",
-            "merged_at": "2026-10-26T02:20:03Z",
-            "closed_at": "2026-10-26T02:20:03Z",
-            "user": {
-              "login": "alexjustesen",
-              "html_url": "https://github.com/alexjustesen",
-              "avatar_url": "https://avatars.githubusercontent.com/u/1144087?v=4"
-            }
-          },
-          {
-            "number": 308,
-            "title": "data: add Drowned Lands Brewery",
-            "url": "https://github.com/openbrewerydb/openbrewerydb/pull/308",
-            "state": "closed",
-            "merged_at": "2026-10-26T02:19:11Z",
-            "closed_at": "2026-10-26T02:19:11Z",
-            "user": {
-              "login": "alexjustesen",
-              "html_url": "https://github.com/alexjustesen",
-              "avatar_url": "https://avatars.githubusercontent.com/u/1144087?v=4"
-            }
-          },
-          {
-            "number": 307,
-            "title": "data: add Warwick Farm Brewing (Jamison, PA)",
-            "url": "https://github.com/openbrewerydb/openbrewerydb/pull/307",
-            "state": "closed",
-            "merged_at": "2026-10-26T02:18:41Z",
-            "closed_at": "2026-10-26T02:18:41Z",
-            "user": {
-              "login": "alexjustesen",
-              "html_url": "https://github.com/alexjustesen",
-              "avatar_url": "https://avatars.githubusercontent.com/u/1144087?v=4"
-            }
-          },
-          {
-            "number": 311,
-            "title": "chore(deps-dev): bump shell-quote from 1.10.0 to 1.12.0",
-            "url": "https://github.com/openbrewerydb/openbrewerydb/pull/311",
-            "state": "closed",
-            "merged_at": "2026-10-26T02:17:25Z",
-            "closed_at": "2026-10-26T02:17:26Z",
-            "user": {
-              "login": "dependabot[bot]",
-              "html_url": "https://github.com/apps/dependabot",
-              "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-            }
-          },
-          {
-            "number": 304,
-            "title": "data: mark Lone Pine Brewing Company as contract",
-            "url": "https://github.com/openbrewerydb/openbrewerydb/pull/304",
-            "state": "closed",
-            "merged_at": "2026-10-07T21:04:24Z",
-            "closed_at": "2026-10-07T21:04:24Z",
-            "user": {
-              "login": "alexjustesen",
-              "html_url": "https://github.com/alexjustesen",
-              "avatar_url": "https://avatars.githubusercontent.com/u/1144087?v=4"
-            }
-          },
-          {
-            "number": 305,
-            "title": "data: add Massachusetts breweries from #291",
-            "url": "https://github.com/openbrewerydb/openbrewerydb/pull/305",
-            "state": "closed",
-            "merged_at": "2026-10-07T21:02:27Z",
-            "closed_at": "2026-10-07T21:02:27Z",
-            "user": {
-              "login": "alexjustesen",
-              "html_url": "https://github.com/alexjustesen",
-              "avatar_url": "https://avatars.githubusercontent.com/u/1144087?v=4"
-            }
           }
         ]
       }
@@ -249,6 +262,14 @@
       "type": "api",
       "source_url": "https://github.com/openbrewerydb/openbrewerydb-laravel-api",
       "releases": [
+        {
+          "tag": "v1.4.0",
+          "title": "v1.4.0",
+          "date": "2026-12-04T21:45:37Z",
+          "url": "https://github.com/openbrewerydb/openbrewerydb-laravel-api/releases/tag/v1.4.0",
+          "notes": "What's Changed\n* Bump laravel/framework from 13.38.0 to 13.40.0 by @dependabot[bot] in https://github.com/openbrewerydb/openbrewerydb-laravel-api/pull/167\n* gh actions: bump docker/login-action from 4.6.0 to 4.8.0 by @dependabot[bot] in https://github.com/openbrewerydb/openbrewerydb-laravel-api/pull/166\n* task: 2026-12-04 dependency updates by @alexjustesen in https://github.com/openbrewerydb/openbrewerydb-laravel-api/pull/169\n* task: upgrade to PHP 8.5 and ServerSideUp v5 by @alexjustesen in https://github.com/openbrewerydb/openbrewerydb-laravel-api/pull/170\nFull Changelog: https://github.com",
+          "notes_truncated": true
+        },
         {
           "tag": "v1.3.0",
           "title": "v1.3.0",
