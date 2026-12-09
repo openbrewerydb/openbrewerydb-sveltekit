@@ -1,6 +1,6 @@
 ---
 title: Documentation
-layout: page
+template: page
 ---
 
 <script>
@@ -115,7 +115,7 @@ Returns a list of breweries.
 
 Filter breweries by city.
 
-**Note:** For the parameters, you can use underscores or [url encoding](https://en.wikipedia.org/wiki/Percent-encoding) for spaces.
+*Note:* For the parameters, you can use underscores or [url encoding](https://en.wikipedia.org/wiki/Percent-encoding) for spaces.
 
 <RunButton endpoint="https://api.openbrewerydb.org/v1/breweries?by_city=san_diego&per_page=3" />
 
@@ -123,7 +123,7 @@ Filter breweries by city.
 
 Filter breweries by country.
 
-**Note:** For the parameters, you can use underscores or [url encoding](https://en.wikipedia.org/wiki/Percent-encoding) for spaces.
+*Note:* For the parameters, you can use underscores or [url encoding](https://en.wikipedia.org/wiki/Percent-encoding) for spaces.
 
 <RunButton endpoint="https://api.openbrewerydb.org/v1/breweries?by_country=south%20korea&per_page=3" />
 
@@ -143,7 +143,7 @@ Comma-separated list of brewery IDs.
 
 Filter breweries by name.
 
-**Note:** For the parameters, you can use underscores or [url encoding](https://en.wikipedia.org/wiki/Percent-encoding) for spaces.
+*Note:* For the parameters, you can use underscores or [url encoding](https://en.wikipedia.org/wiki/Percent-encoding) for spaces.
 
 <RunButton endpoint="https://api.openbrewerydb.org/v1/breweries?by_name=san_diego&per_page=3" />
 
@@ -151,7 +151,7 @@ Filter breweries by name.
 
 Filter breweries by state.
 
-**Note:** Full state name is required; no abbreviations. For the parameters, you can use underscores or [url encoding](https://en.wikipedia.org/wiki/Percent-encoding) for spaces.
+*Note:* Full state name is required; no abbreviations. For the parameters, you can use underscores or [url encoding](https://en.wikipedia.org/wiki/Percent-encoding) for spaces.
 
 <RunButton endpoint="https://api.openbrewerydb.org/v1/breweries?by_state=california&per_page=3" />
 
@@ -161,7 +161,7 @@ Filter breweries by postal code.
 
 May be filtered by basic (5 digit) postal code or more precisely filtered by postal+4 (9 digit) code.
 
-**Note:** If filtering by postal+4 the search must include either a hyphen or an underscore.
+*Note:* If filtering by postal+4 the search must include either a hyphen or an underscore.
 
 <RunButton endpoint="https://api.openbrewerydb.org/v1/breweries?by_postal=92101&per_page=3" />
 
@@ -194,7 +194,7 @@ The offset or page of breweries to return.
 
 Number of breweries to return each call.
 
-**Note:** Default per page 50. Max per page is 200.
+*Note:* Default per page 50. Max per page is 200.
 
 <RunButton endpoint="https://api.openbrewerydb.org/v1/breweries?per_page=2" />
 
@@ -205,7 +205,7 @@ Sort the results by one or more fields.
 - `asc` for ascending order
 - `desc` for descending order
 
-**Note:** `by_dist` does not work with the `sort` filter since it is a filter of its own.
+*Note:* `by_dist` does not work with the `sort` filter since it is a filter of its own.
 
 <RunButton endpoint="https://api.openbrewerydb.org/v1/breweries?by_state=california&sort=type,name:asc&per_page=3" />
 
@@ -265,7 +265,7 @@ Get a random brewery.
 | `state`          | string         | State abbreviation or name (deprecated)                       |
 | `street`         | string or null | Street address (deprecated)                                   |
 
-**Note:** Returns a single brewery object by default, or an array of brewery objects when `size` is greater than 1.
+*Note:* Returns a single brewery object by default, or an array of brewery objects when `size` is greater than 1.
 
 ---
 
@@ -308,7 +308,7 @@ Search for breweries based on a search term. The search performs partial, case-i
 | `state`          | string         | State abbreviation or name (deprecated)                       |
 | `street`         | string or null | Street address (deprecated)                                   |
 
-**Note:** Returns an empty array `[]` when no breweries match the search query.
+*Note:* Returns an empty array `[]` when no breweries match the search query.
 
 ---
 

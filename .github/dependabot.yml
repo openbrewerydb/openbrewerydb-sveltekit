@@ -6,6 +6,10 @@ updates:
       interval: weekly
     cooldown:
       default-days: 7
+    ignore:
+      # Blocked by #160: Pages-to-Workers migration required.
+      - dependency-name: '@sveltejs/adapter-cloudflare'
+        versions: ['>=9.0.0']
     groups:
       minor-and-patch:
         update-types: [minor, patch]

@@ -1,6 +1,6 @@
 ---
 title: About
-layout: page
+template: page
 ---
 
 Created and maintained by [Chris J Mears](https://chrisjmears.com/) and [Wandering Leaf Studios LLC](https://wanderingleafstudios.com/).
