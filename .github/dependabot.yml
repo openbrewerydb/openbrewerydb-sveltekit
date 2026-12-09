@@ -10,9 +10,15 @@ updates:
       # Blocked by #160: Pages-to-Workers migration required.
       - dependency-name: '@sveltejs/adapter-cloudflare'
         versions: ['>=9.0.0']
+      - dependency-name: '@sveltejs/adapter-cloudflare'
+        versions: ['8.0.3', '8.0.4']
     groups:
+      adapter-cloudflare:
+        patterns: ['@sveltejs/adapter-cloudflare']
+        update-types: [minor, patch]
       minor-and-patch:
         update-types: [minor, patch]
+        exclude-patterns: ['@sveltejs/adapter-cloudflare']
   - package-ecosystem: github-actions
     directory: /
     schedule:

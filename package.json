@@ -34,7 +34,7 @@
     "@mdsvex/plugin-external-links": "^0.1.1",
     "@playwright/test": "^1.65.2",
     "@sentry/sveltekit": "^11.22.0",
-    "@sveltejs/adapter-cloudflare": "^8.0.4",
+    "@sveltejs/adapter-cloudflare": "8.0.2",
     "@sveltejs/kit": "^3.4.1",
     "@sveltejs/vite-plugin-svelte": "^7.3.2",
     "@types/node": "^26.6.11",
