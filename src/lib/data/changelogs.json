@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T05:58:41.863Z",
+  "generated_at": "2026-12-09T03:56:14.321Z",
   "repos": {
     "openbrewerydb/openbrewerydb": {
       "type": "dataset",
@@ -8,6 +8,71 @@
       "fallback": {
         "kind": "pull_requests",
         "items": [
+          {
+            "number": 351,
+            "title": "Update Rickety Cricket Brewing & Pizzeria in Kingman",
+            "url": "https://github.com/openbrewerydb/openbrewerydb/pull/351",
+            "state": "closed",
+            "merged_at": "2026-12-09T03:43:59Z",
+            "closed_at": "2026-12-09T03:43:59Z",
+            "user": {
+              "login": "chrisjm",
+              "html_url": "https://github.com/chrisjm",
+              "avatar_url": "https://avatars.githubusercontent.com/u/96110?v=4"
+            }
+          },
+          {
+            "number": 350,
+            "title": "data: mark Hyperion Brewing and Wicked Barley (Jacksonville) as closed",
+            "url": "https://github.com/openbrewerydb/openbrewerydb/pull/350",
+            "state": "closed",
+            "merged_at": "2026-12-09T03:41:36Z",
+            "closed_at": "2026-12-09T03:41:36Z",
+            "user": {
+              "login": "vlookup",
+              "html_url": "https://github.com/vlookup",
+              "avatar_url": "https://avatars.githubusercontent.com/u/7464196?v=4"
+            }
+          },
+          {
+            "number": 345,
+            "title": "data: fix swapped coordinates for Goat Island Brewing and Vadia",
+            "url": "https://github.com/openbrewerydb/openbrewerydb/pull/345",
+            "state": "closed",
+            "merged_at": "2026-12-09T03:37:25Z",
+            "closed_at": "2026-12-09T03:37:25Z",
+            "user": {
+              "login": "AndreaBozzo",
+              "html_url": "https://github.com/AndreaBozzo",
+              "avatar_url": "https://avatars.githubusercontent.com/u/11338226?v=4"
+            }
+          },
+          {
+            "number": 344,
+            "title": "data: add The Plourd Brewery to Connecticut",
+            "url": "https://github.com/openbrewerydb/openbrewerydb/pull/344",
+            "state": "closed",
+            "merged_at": "2026-12-09T03:36:25Z",
+            "closed_at": "2026-12-09T03:36:25Z",
+            "user": {
+              "login": "alexjustesen",
+              "html_url": "https://github.com/alexjustesen",
+              "avatar_url": "https://avatars.githubusercontent.com/u/1144087?v=4"
+            }
+          },
+          {
+            "number": 349,
+            "title": "data: fix 2 truncated brewery names in Germany",
+            "url": "https://github.com/openbrewerydb/openbrewerydb/pull/349",
+            "state": "closed",
+            "merged_at": "2026-12-09T03:35:52Z",
+            "closed_at": "2026-12-09T03:35:52Z",
+            "user": {
+              "login": "omphteliba",
+              "html_url": "https://github.com/omphteliba",
+              "avatar_url": "https://avatars.githubusercontent.com/u/196336?v=4"
+            }
+          },
           {
             "number": 341,
             "title": "data: mark Black Market Brewing Co in Temecula as closed",
@@ -184,71 +249,6 @@
             "state": "closed",
             "merged_at": "2026-12-03T04:00:37Z",
             "closed_at": "2026-12-03T04:00:37Z",
-            "user": {
-              "login": "alexjustesen",
-              "html_url": "https://github.com/alexjustesen",
-              "avatar_url": "https://avatars.githubusercontent.com/u/1144087?v=4"
-            }
-          },
-          {
-            "number": 321,
-            "title": "data: close 5 and update 31 breweries in New Hampshire",
-            "url": "https://github.com/openbrewerydb/openbrewerydb/pull/321",
-            "state": "closed",
-            "merged_at": "2026-11-30T00:45:48Z",
-            "closed_at": "2026-11-30T00:45:48Z",
-            "user": {
-              "login": "alexjustesen",
-              "html_url": "https://github.com/alexjustesen",
-              "avatar_url": "https://avatars.githubusercontent.com/u/1144087?v=4"
-            }
-          },
-          {
-            "number": 319,
-            "title": "data: close 4 and update 15 breweries in Vermont",
-            "url": "https://github.com/openbrewerydb/openbrewerydb/pull/319",
-            "state": "closed",
-            "merged_at": "2026-11-30T00:45:28Z",
-            "closed_at": "2026-11-30T00:45:28Z",
-            "user": {
-              "login": "alexjustesen",
-              "html_url": "https://github.com/alexjustesen",
-              "avatar_url": "https://avatars.githubusercontent.com/u/1144087?v=4"
-            }
-          },
-          {
-            "number": 318,
-            "title": "data: add 9 Brickyard Hollow Brewing locations in Maine",
-            "url": "https://github.com/openbrewerydb/openbrewerydb/pull/318",
-            "state": "closed",
-            "merged_at": "2026-11-30T00:45:10Z",
-            "closed_at": "2026-11-30T00:45:10Z",
-            "user": {
-              "login": "alexjustesen",
-              "html_url": "https://github.com/alexjustesen",
-              "avatar_url": "https://avatars.githubusercontent.com/u/1144087?v=4"
-            }
-          },
-          {
-            "number": 317,
-            "title": "data: rename Circa Brewing Co to Sound + Fury Brewery and Kitchen",
-            "url": "https://github.com/openbrewerydb/openbrewerydb/pull/317",
-            "state": "closed",
-            "merged_at": "2026-11-29T19:15:24Z",
-            "closed_at": "2026-11-29T19:15:24Z",
-            "user": {
-              "login": "alexjustesen",
-              "html_url": "https://github.com/alexjustesen",
-              "avatar_url": "https://avatars.githubusercontent.com/u/1144087?v=4"
-            }
-          },
-          {
-            "number": 316,
-            "title": "data: update 4 breweries in Connecticut",
-            "url": "https://github.com/openbrewerydb/openbrewerydb/pull/316",
-            "state": "closed",
-            "merged_at": "2026-11-29T19:15:06Z",
-            "closed_at": "2026-11-29T19:15:06Z",
             "user": {
               "login": "alexjustesen",
               "html_url": "https://github.com/alexjustesen",
