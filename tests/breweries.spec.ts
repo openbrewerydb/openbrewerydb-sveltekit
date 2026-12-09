@@ -18,13 +18,23 @@ test.describe('Breweries Listing', () => {
   });
 
   /**
-   * Landing state (no query) shows CTA to browse.
+   * Landing state (no query) shows browse sections and the old URL redirects.
    */
-  test('landing shows CTA when no query', async ({ page }) => {
+  test('landing shows browse sections and old URL redirects', async ({
+    page,
+  }) => {
     await page.goto('/breweries');
-    const cta = page.getByRole('link', { name: /Browse Breweries/i });
-    await expect(cta).toBeVisible({ timeout: 15000 });
-    await expect(cta).toHaveAttribute('href', '/breweries/browse');
+    for (const name of ['By Country', 'By State/Province', 'By Type']) {
+      await expect(page.getByRole('heading', { name, level: 2 })).toBeVisible({
+        timeout: 15000,
+      });
+    }
+
+    await page.goto('/breweries/browse');
+    await expect(page).toHaveURL('/breweries', { timeout: 15000 });
+    await expect(
+      page.getByRole('heading', { name: 'By Country', level: 2 })
+    ).toBeVisible({ timeout: 15000 });
   });
 
   /**

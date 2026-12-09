@@ -2,6 +2,14 @@ import { API_URL } from '#lib/utils.js';
 import { redirect } from '@sveltejs/kit';
 import * as Sentry from '@sentry/sveltekit';
 import type { Brewery, Metadata } from '#lib/types.js';
+import stateCountryMapping from '#lib/data/state-country-mapping.json';
+
+interface BreweryMetaResponse {
+  total: string;
+  by_country: Record<string, number>;
+  by_state: Record<string, number>;
+  by_type: Record<string, number>;
+}
 
 // Count each search once (first page), not every pagination click.
 const countSearch = (page: number, outcome: string) => {
@@ -23,15 +31,66 @@ export async function load({ url, fetch }) {
   const per_page = parseInt(url.searchParams.get('per_page') || '20');
 
   if (!query && !byState && !byType) {
-    return {
-      breweries: [],
-      meta: {
-        total: '0',
-        page: page.toString(),
-        per_page: per_page.toString(),
-        query: '',
-      },
+    const meta = {
+      total: '0',
+      page: page.toString(),
+      per_page: per_page.toString(),
+      query: '',
     };
+
+    try {
+      const response = await fetch(`${API_URL}/breweries/meta`);
+
+      if (!response.ok) {
+        console.error(`❌ API request failed with status ${response.status}`);
+        return {
+          breweries: [],
+          meta,
+          byCountry: [],
+          byState: [],
+          byType: [],
+          error: `Failed to fetch metadata with status ${response.status}`,
+        };
+      }
+
+      const data: BreweryMetaResponse = await response.json();
+
+      const byCountry = Object.entries(data.by_country)
+        .map(([name, count]) => ({ name, count }))
+        .sort((a, b) => a.name.localeCompare(b.name));
+
+      const byState = Object.entries(data.by_state)
+        .map(([name, count]) => ({
+          name,
+          count,
+          country:
+            stateCountryMapping[name as keyof typeof stateCountryMapping] ??
+            null,
+        }))
+        .sort((a, b) => a.name.localeCompare(b.name));
+
+      const byType = Object.entries(data.by_type)
+        .map(([name, count]) => ({ name, count }))
+        .sort((a, b) => a.name.localeCompare(b.name));
+
+      return {
+        breweries: [],
+        meta,
+        byCountry,
+        byState,
+        byType,
+      };
+    } catch (error) {
+      console.error('❌ Error fetching brewery metadata:', error);
+      return {
+        breweries: [],
+        meta,
+        byCountry: [],
+        byState: [],
+        byType: [],
+        error: 'Failed to fetch brewery metadata',
+      };
+    }
   }
 
   try {
