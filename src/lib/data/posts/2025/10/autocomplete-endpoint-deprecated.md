@@ -1,5 +1,5 @@
 ---
-layout: news
+template: news
 title: Autocomplete Endpoint Deprecated
 description: The autocomplete endpoint is deprecated and will be removed from v1 by the end of the year.
 date: 2025-10-29T19:00:00-07:00

@@ -1,5 +1,5 @@
 ---
-layout: news
+template: news
 title: Introducing News and Changelog pages
 description: Announcing the new OpenBreweryDB News and Changelog pages.
 date: 2025-08-25T21:00:00-07:00

@@ -1,5 +1,5 @@
 ---
-layout: news
+template: news
 title: Dataset Milestones - 11,000+ Breweries, New Site Features, and API v1.1.0
 description: "The homepage got a refresh, featuring a new 'Browse Breweries by Country' view. Plus, API v1.1.0 shipped with automated Scribe docs and Laravel updates."
 date: 2026-06-05T12:00:00-07:00
@@ -19,11 +19,11 @@ The homepage got a refresh and there's now a "Browse Breweries" page where you c
 
 ## 📊 Milestone: We Crossed 11,000 Breweries!
 
-We didn't just cross the 10,000 mark—we blew right past it. The dataset now tracks **11,744 breweries across 23 countries**.
+We didn't just cross the 10,000 mark—we blew right past it. The dataset now tracks *11,744 breweries across 23 countries*.
 
 A massive shoutout to the community for expanding our international coverage:
 
-- [@simonmackinnon](https://github.com/simonmackinnon) contributed ~1,440 German breweries ([#268](https://github.com/openbrewerydb/openbrewerydb/pull/268)), followed by scrapes for Belgium and New Zealand ([#270](https://github.com/openbrewerydb/openbrewerydb/pull/270)).
+- [@simonmackinnon](https://github.com/simonmackinnon) contributed \~1,440 German breweries ([#268](https://github.com/openbrewerydb/openbrewerydb/pull/268)), followed by scrapes for Belgium and New Zealand ([#270](https://github.com/openbrewerydb/openbrewerydb/pull/270)).
 - [@kpomer](https://github.com/kpomer) added 68 breweries from Finland ([#250](https://github.com/openbrewerydb/openbrewerydb/pull/250)).
 - [@lglasbergen](https://github.com/lglasbergen) added 81 breweries from the Netherlands ([#248](https://github.com/openbrewerydb/openbrewerydb/pull/248)).
 - Plus, ongoing state-level audits keep cleaning up and validating US data.
@@ -58,13 +58,13 @@ OpenBreweryDB runs entirely on volunteer effort. Huge thanks to everyone pushing
 
 ...and everyone else who filed an issue, opened a PR, or suggested a fix. Every single brewery counts!
 
-> **Note:** If you’ve contributed and don't see your name under the [Contributors section](https://www.openbrewerydb.org#contributors-title) on the homepage, please reach out so we can make sure you're properly credited!
+> *Note:* If you’ve contributed and don't see your name under the [Contributors section](https://www.openbrewerydb.org#contributors-title) on the homepage, please reach out so we can make sure you're properly credited!
 
 ## 🍻 Get Involved
 
 Want to help out or just hang out with the community?
 
-- **Add data:** If your favorite local spot is missing, check out our [Contributing Guidelines](https://github.com/openbrewerydb/openbrewerydb/blob/master/CONTRIBUTING.md) and submit a PR.
-- **Join the chat:** Connect with us on [Discord](https://discord.gg/3G3syaD) or follow along on [Bluesky](https://bsky.app/profile/openbrewerydb.org) and [GitHub](https://github.com/openbrewerydb).
+- *Add data:* If your favorite local spot is missing, check out our [Contributing Guidelines](https://github.com/openbrewerydb/openbrewerydb/blob/master/CONTRIBUTING.md) and submit a PR.
+- *Join the chat:* Connect with us on [Discord](https://discord.gg/3G3syaD) or follow along on [Bluesky](https://bsky.app/profile/openbrewerydb.org) and [GitHub](https://github.com/openbrewerydb).
 
 Cheers! 🍻
