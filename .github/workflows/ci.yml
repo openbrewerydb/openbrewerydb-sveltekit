@@ -17,6 +17,8 @@ jobs:
         run: npm ci
       - name: Run checks
         run: npm run check
+      - name: Run build
+        run: npx vite build
       - name: Run unit tests
         run: npm run test:unit
       - name: Run lint
