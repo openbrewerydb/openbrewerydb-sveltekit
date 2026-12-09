@@ -1,5 +1,6 @@
 <script lang="ts">
   import BreweriesTable from '#lib/components/BreweriesTable.svelte';
+  import BreweryBrowse from '#lib/components/BreweryBrowse.svelte';
   import BreweryCard from '#lib/components/BreweryCard.svelte';
   import BrewerySearchForm from '#lib/components/BrewerySearchForm.svelte';
   import Pagination from '#lib/components/Pagination.svelte';
@@ -55,7 +56,7 @@
 </script>
 
 <SEO
-  title="Search Breweries"
+  title="Search & Browse Breweries"
   description="Search and browse breweries from the Open Brewery DB dataset."
 />
 
@@ -200,15 +201,11 @@
       </p>
     </div>
   {:else}
-    <div class="flex items-center justify-center text-center py-12">
-      <div class="rounded-md shadow">
-        <a
-          href="/breweries/browse"
-          class="px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-amber-600 hover:bg-amber-700 md:py-4 md:text-lg md:px-10"
-        >
-          Browse Breweries
-        </a>
-      </div>
-    </div>
+    <BreweryBrowse
+      byCountry={data.byCountry || []}
+      byState={data.byState || []}
+      byType={data.byType || []}
+      error={data.error}
+    />
   {/if}
 </div>
