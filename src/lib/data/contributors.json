@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T01:14:18.844Z",
+  "generated_at": "2026-12-15T01:40:57.040Z",
   "repositories": [
     "openbrewerydb/openbrewerydb",
     "openbrewerydb/openbrewerydb-laravel-api",
@@ -12,11 +12,11 @@
       "id": 96110,
       "avatar_url": "https://avatars.githubusercontent.com/u/96110?v=4",
       "html_url": "https://github.com/chrisjm",
-      "contributions": 587,
+      "contributions": 590,
       "repos": [
         {
           "type": "dataset",
-          "contributions": 416,
+          "contributions": 419,
           "url": "https://github.com/openbrewerydb/openbrewerydb"
         },
         {
@@ -36,11 +36,11 @@
       "id": 1144087,
       "avatar_url": "https://avatars.githubusercontent.com/u/1144087?v=4",
       "html_url": "https://github.com/alexjustesen",
-      "contributions": 159,
+      "contributions": 162,
       "repos": [
         {
           "type": "dataset",
-          "contributions": 56,
+          "contributions": 59,
           "url": "https://github.com/openbrewerydb/openbrewerydb"
         },
         {

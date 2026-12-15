@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T01:14:16.888Z",
+  "generated_at": "2026-12-15T01:40:54.794Z",
   "repos": {
     "openbrewerydb/openbrewerydb": {
       "type": "dataset",
@@ -8,6 +8,19 @@
       "fallback": {
         "kind": "pull_requests",
         "items": [
+          {
+            "number": 347,
+            "title": "data: add 4 breweries in the Bahamas",
+            "url": "https://github.com/openbrewerydb/openbrewerydb/pull/347",
+            "state": "closed",
+            "merged_at": "2026-12-15T01:36:43Z",
+            "closed_at": "2026-12-15T01:36:43Z",
+            "user": {
+              "login": "alexjustesen",
+              "html_url": "https://github.com/alexjustesen",
+              "avatar_url": "https://avatars.githubusercontent.com/u/1144087?v=4"
+            }
+          },
           {
             "number": 348,
             "title": "data: add 18 brewery locations in Puerto Rico",
@@ -253,19 +266,6 @@
               "login": "AndreaBozzo",
               "html_url": "https://github.com/AndreaBozzo",
               "avatar_url": "https://avatars.githubusercontent.com/u/11338226?v=4"
-            }
-          },
-          {
-            "number": 344,
-            "title": "data: add The Plourd Brewery to Connecticut",
-            "url": "https://github.com/openbrewerydb/openbrewerydb/pull/344",
-            "state": "closed",
-            "merged_at": "2026-12-09T03:36:25Z",
-            "closed_at": "2026-12-09T03:36:25Z",
-            "user": {
-              "login": "alexjustesen",
-              "html_url": "https://github.com/alexjustesen",
-              "avatar_url": "https://avatars.githubusercontent.com/u/1144087?v=4"
             }
           }
         ]
