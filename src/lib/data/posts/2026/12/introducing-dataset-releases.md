@@ -2,7 +2,7 @@
 template: news
 title: Versioned Dataset Releases - Stable Downloads, Checksums, and 12,875 Breweries
 description: "The dataset now ships as automated, versioned GitHub Releases with stable download URLs, SHA256 checksums, and complete bundles. First release: v2026.12.31."
-date: 2026-12-30T12:00:00-07:00
+date: 2026-12-30T19:00:00-07:00
 authors: ['chrisjm']
 ---
 
