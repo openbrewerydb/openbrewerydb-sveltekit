@@ -58,6 +58,9 @@
       <NavMenuItem href="/breweries" {toggleMenu} isMobile={true}
         >Breweries</NavMenuItem
       >
+      <NavMenuItem href="/dataset" {toggleMenu} isMobile={true}
+        >Dataset</NavMenuItem
+      >
       <NavMenuItem href="/documentation" {toggleMenu} isMobile={true}
         >Docs</NavMenuItem
       >

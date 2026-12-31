@@ -27,6 +27,15 @@ function stripMarkdown(md = '') {
       .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
       // headings
       .replace(/^#{1,6}\s*/gm, '')
+      // tables: drop separator rows, join cells
+      .replace(/^\|[\s:|-]+\|$/gm, '')
+      .replace(/^\|(.+)\|$/gm, (_, row) =>
+        row
+          .split('|')
+          .map((cell) => cell.trim())
+          .filter(Boolean)
+          .join(' — ')
+      )
       // emphasis
       .replace(/([*_]{1,3})(\S.*?\S)\1/g, '$2')
       // blockquotes

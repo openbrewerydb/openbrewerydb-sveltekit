@@ -23,6 +23,19 @@
   }
 
   let { data }: Props = $props();
+
+  function fmtReleaseDate(iso?: string | null): string {
+    if (!iso) return '';
+    try {
+      return new Date(iso).toLocaleDateString(undefined, {
+        year: 'numeric',
+        month: 'short',
+        day: '2-digit',
+      });
+    } catch {
+      return iso;
+    }
+  }
 </script>
 
 <SEO
@@ -291,12 +304,23 @@
           <h3 class="text-lg font-bold text-gray-900 mb-1">Bulk Downloads</h3>
           <p class="text-sm text-gray-700 leading-relaxed">
             Need offline access? <a
-              href="https://github.com/openbrewerydb/openbrewerydb"
+              href="/dataset"
               class="text-amber-600 hover:text-amber-900 underline"
               >Download the complete dataset</a
-            > in raw formats like CSV or SQL to power your own database or
-            perform offline analytics.
+            > as versioned, checksum-verified releases in CSV, JSON, or SQL to
+            power your own database or perform offline analytics.
           </p>
+          {#if data.latestRelease}
+            <p class="mt-2 text-xs text-gray-500">
+              Current release:
+              <a
+                href={data.latestRelease.url}
+                class="text-amber-600 hover:text-amber-900 underline"
+                >{data.latestRelease.tag}</a
+              >
+              · {fmtReleaseDate(data.latestRelease.date)}
+            </p>
+          {/if}
         </div>
       </div>
 

@@ -29,7 +29,7 @@ Since then, the data has been updated via the [GitHub dataset repository](https:
 
 ## How often is the data updated?
 
-We are working on an editing UI and an automated pipeline for regular batch imports. [Join Discord](https://discord.gg/WMPB3VZ) if you'd like to help!
+The data is updated continuously by community contributions via pull requests, and the dataset now ships as automated, versioned releases ([see the latest](https://github.com/openbrewerydb/openbrewerydb/releases)). We're also still working on an editing UI. [Join Discord](https://discord.gg/WMPB3VZ) if you'd like to help!
 
 ## Can I use Open Brewery DB for production use or for-profit?
 

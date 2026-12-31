@@ -2,8 +2,23 @@ import type { PageServerLoad } from './$types';
 import { getMetrics } from '#lib/server/metrics.js';
 import { API_URL } from '#lib/utils.js';
 import searchSuggestions from '#lib/data/search-suggestions.json';
+import changelogs from '#lib/data/changelogs.json';
 
 export const load: PageServerLoad = async ({ fetch, setHeaders }) => {
+  // Latest dataset release for the Bulk Downloads card
+  const datasetRepo = (
+    changelogs.repos as Record<
+      string,
+      {
+        releases?: Array<{
+          tag: string | null;
+          date: string | null;
+          url: string;
+        }>;
+      }
+    >
+  )['openbrewerydb/openbrewerydb'];
+  const latestRelease = datasetRepo?.releases?.[0] ?? null;
   // Fetch live dataset metadata from the API
   let dbMetrics = null;
   try {
@@ -39,5 +54,6 @@ export const load: PageServerLoad = async ({ fetch, setHeaders }) => {
     metrics,
     dbMetrics,
     searchSuggestions: selectedSuggestions,
+    latestRelease,
   };
 };

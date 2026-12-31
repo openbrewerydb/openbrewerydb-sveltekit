@@ -51,6 +51,8 @@ Require `GITHUB_TOKEN` environment variable:
 - News posts are markdown files in `src/lib/data/posts/YYYY/MM/` with `template: news` frontmatter; they're auto-discovered (no code changes needed)
 - **AI transparency**: user-facing content drafted with AI assistance (news posts, social copy, docs) must include a short disclosure, e.g. `> *Note:* This story was drafted with AI assistance and reviewed and edited by a human before publishing.`
 - Unpublished working files (social post drafts, etc.) live in `drafts/` (gitignored)
+- The `/dataset` page and the homepage "current release" line read `changelogs.json`; after a dataset release, re-run `npm run changelogs:build` (needs `GITHUB_TOKEN`) to refresh them
+- Release tag dates (`vYYYY.MM.DD`) are UTC-based — mention this when writing about versioning to avoid timezone confusion
 
 ## Dependency Maintenance
 

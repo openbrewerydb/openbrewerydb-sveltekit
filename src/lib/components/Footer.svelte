@@ -22,9 +22,7 @@
       </div>
 
       <div class="px-5 py-2">
-        <NavMenuItem href="https://github.com/openbrewerydb/openbrewerydb"
-          >Dataset</NavMenuItem
-        >
+        <NavMenuItem href="/dataset">Dataset</NavMenuItem>
       </div>
 
       <div class="px-5 py-2">
@@ -107,7 +105,7 @@
       </a>
     </div>
     <p class="mt-8 text-center text-base text-gray-700">
-      &copy; 2025 Open Brewery DB. All rights reserved.
+      &copy; 2026 Open Brewery DB. All rights reserved.
     </p>
   </div>
 </footer>

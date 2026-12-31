@@ -5,6 +5,7 @@ export const prerender = true;
 const staticPaths = [
   '/',
   '/breweries',
+  '/dataset',
   '/about',
   '/news',
   '/changelogs',

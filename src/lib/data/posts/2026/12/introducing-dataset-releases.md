@@ -2,7 +2,7 @@
 template: news
 title: Versioned Dataset Releases - Stable Downloads, Checksums, and 12,875 Breweries
 description: "The dataset now ships as automated, versioned GitHub Releases with stable download URLs, SHA256 checksums, and complete bundles. First release: v2026.12.31."
-date: 2026-12-30T19:00:00-07:00
+date: 2026-12-30T19:00:00-08:00
 authors: ['chrisjm']
 ---
 
@@ -15,6 +15,8 @@ Let's dive in! 🍻
 ## 🏷️ Versioned GitHub Releases
 
 Dataset snapshots now use calendar versioning (`vYYYY.MM.DD`, with `.N` for same-day corrections). The first release is `v2026.12.31`.
+
+Tag dates use UTC, so a release published in the evening Pacific time may carry the next day's date.
 
 Every release is a proper GitHub Release, so you can grab an exact, known-good snapshot instead of pulling from `main` or `raw` and hoping for the best.
 
