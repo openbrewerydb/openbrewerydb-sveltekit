@@ -46,6 +46,12 @@ Require `GITHUB_TOKEN` environment variable:
 - `npm run changelogs:build` - changelog data
 - `npm run contributors:build` - contributor data
 
+## Content
+
+- News posts are markdown files in `src/lib/data/posts/YYYY/MM/` with `template: news` frontmatter; they're auto-discovered (no code changes needed)
+- **AI transparency**: user-facing content drafted with AI assistance (news posts, social copy, docs) must include a short disclosure, e.g. `> *Note:* This story was drafted with AI assistance and reviewed and edited by a human before publishing.`
+- Unpublished working files (social post drafts, etc.) live in `drafts/` (gitignored)
+
 ## Dependency Maintenance
 
 - Dependabot (`.github/dependabot.yml`) opens a weekly grouped minor/patch PR plus individual major PRs, with a 7-day cooldown

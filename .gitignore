@@ -5,6 +5,9 @@
 /build
 /.wrangler
 
+# Drafts (unpublished working files)
+/drafts/
+
 # Windsurf
 .windsurfrules
 
